@@ -78,7 +78,7 @@ bgc-soumyajitghosh-spss-project/
 ├── Problem Statement.pdf              # Problem Background
 ├── Dataset.csv                        # Input Dataset (from ChatGPT)
 ├── Stream.str                         # IBM SPSS Modeler Stream
-└── Readme.md                          # Project Documentation
+└── README.md                          # Project Documentation
 ```
 
 ## Author
