@@ -73,7 +73,7 @@ The workflow illustrates the different data preparation and enrichment operation
 bgc-soumyajitghosh-spss-project/
 │
 ├── Assets/
-│   └── Stream Preview.png             # Stream Preview
+│   └── Stream-Preview.png             # Stream Preview
 ├── Data Enrichment and Cleaning.pdf   # Detailed Workflow and Results
 ├── Problem Statement.pdf              # Problem Background
 ├── Dataset.csv                        # Input Dataset (from ChatGPT)
