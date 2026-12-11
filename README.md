@@ -75,10 +75,10 @@ bgc-soumyajitghosh-spss-project/
 ├── Assets/
 │   └── Stream-Preview.png             # Stream Preview
 ├── Data Enrichment and Cleaning.pdf   # Detailed Workflow and Results
-├── Problem Statement.pdf              # Problem Background
 ├── Dataset.csv                        # Input Dataset (from ChatGPT)
-├── Stream.str                         # IBM SPSS Modeler Stream
-└── README.md                          # Project Documentation
+├── Problem Statement.pdf              # Problem Background
+├── README.md                          # Project Documentation
+└── Stream.str                         # IBM SPSS Modeler Stream
 ```
 
 ## Author
