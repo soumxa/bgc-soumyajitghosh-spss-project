@@ -17,7 +17,7 @@ To clean and enrich the hotel customer dataset by:
 - Creating new attributes for customer and revenue analysis.
 
 ## Dataset
-**Source:** [ChatGPT – Four Seasons Hotel Customer Data]
+**Source:** ChatGPT – Four Seasons Hotel Customer Data
 
 **Key Attributes:**
 - Customer Information: Customer ID, Name, Age, Email.
