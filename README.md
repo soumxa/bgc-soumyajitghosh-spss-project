@@ -53,7 +53,7 @@ To clean and enrich the hotel customer dataset by:
 ## Conclusion
 The project successfully demonstrates data cleaning and enrichment using IBM SPSS Modeler. The resulting dataset is more structured and suitable for further analysis, customer segmentation, revenue analysis, and predictive modelling.
 
-![IBM SPSS Modeler Stream Preview](Assets/Stream Preview.png)
+![IBM SPSS Modeler Stream Preview](Assets/Stream-Preview.png)
 
 ### IBM SPSS Modeler Stream Preview
 
